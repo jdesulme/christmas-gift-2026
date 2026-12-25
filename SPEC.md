@@ -1,7 +1,7 @@
 # Christmas Gift 2026 — Product and Technical Specification
 
-**Status:** Ready for implementation  
-**Deployment target:** GitHub Pages  
+**Status:** Ready for implementation
+**Deployment target:** GitHub Pages, once visibility is explicitly configured
 **Current repository state:** Specification and placeholder only; the experience is not implemented.
 
 ## 1. Product summary
@@ -118,7 +118,11 @@ The first implementation is ready when all of the following are true:
 7. Reduced-motion mode removes or minimizes movement without hiding content or changing the flow.
 8. The layout works at 320 CSS pixels and larger, with no horizontal overflow; messages remain readable at zoom.
 9. The experience remains usable if optional decorative effects are unavailable.
-10. A push to `main` publishes the static site through GitHub Actions Pages, with no build or third-party runtime dependency.
+10. Once GitHub Pages is explicitly configured with the intended visibility, the workflow can publish the static site, with no build or third-party runtime dependency.
+
+### Deployment visibility
+
+The current repository is a private personal repository. GitHub Pages private visibility requires a GitHub Enterprise Cloud organization; do not enable Pages on this repository unless public site access is acceptable or the repository is moved into an eligible organization. Keep the deployment workflow manual-only until visibility is decided.
 
 ## 10. Suggested implementation checks
 

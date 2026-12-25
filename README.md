@@ -6,7 +6,7 @@ A build-ready specification for a small, festive Christmas gift-opening experien
 
 ## GitHub Pages
 
-The included workflow publishes the repository root whenever changes are pushed to `main`. It attempts to enable GitHub Pages automatically; if repository or account policy prevents that, open **Settings → Pages**, select **GitHub Actions** as the build and deployment source, and rerun the workflow.
+The deployment workflow is manual-only and will not publish on pushes. This repository is private, and GitHub requires a GitHub Enterprise Cloud organization for private Pages visibility. Keep Pages disabled unless you intentionally choose a supported visibility and configure it under **Settings → Pages**. Once Pages is configured, the workflow can be run from the Actions tab.
 
 ## Later implementation direction
 
