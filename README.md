@@ -6,7 +6,7 @@ A build-ready specification for a small, festive Christmas gift-opening experien
 
 ## GitHub Pages
 
-The deployment workflow is manual-only and will not publish on pushes. This repository is private, and GitHub requires a GitHub Enterprise Cloud organization for private Pages visibility. Keep Pages disabled unless you intentionally choose a supported visibility and configure it under **Settings → Pages**. Once Pages is configured, the workflow can be run from the Actions tab.
+The deployment workflow runs on pushes to `main` (including merged pull requests) and can also be started manually from the Actions tab. It checks out the repository and verifies that the root `index.html` exists before publishing. Configure Pages to use GitHub Actions under **Settings → Pages** if needed.
 
 ## Later implementation direction
 
