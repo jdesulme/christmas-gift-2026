@@ -5,13 +5,14 @@
  *   1. KANE recovery sneakers
  *   2. Coming soon: replacement Groove Life workout ring, All White Pearl
  *   3. Glen Ivy gift card
+ *   4. GhostBed Climate Pro™ active cooling & heating mattress cover
  */
 window.CHRISTMAS_GIFTS = [
   {
     id: "kane-recovery-sneakers",
     label: "Gift 1",
     tagText: "No. 01",
-    kicker: "Gift 1 of 3 · For Every Finish Line",
+    kicker: "Gift 1 of 4 · For Every Finish Line",
     title: "KANE Recovery Sneakers",
     message:
       "Easy slip-on post-run footwear for long training runs and women’s marathon days. Kick off your running shoes, step into something breathable and cushioned, and enjoy every moment after the finish line.",
@@ -49,7 +50,7 @@ window.CHRISTMAS_GIFTS = [
     id: "groove-life-workout-ring",
     label: "Gift 2",
     tagText: "Sneak Peek",
-    kicker: "Gift 2 of 3 · On Its Way",
+    kicker: "Gift 2 of 4 · On Its Way",
     title: "Coming soon: replacement Groove Life workout ring, All White Pearl",
     message:
       "Not quite under the tree yet, so consider this your official sneak peek — a fresh replacement Groove Life workout ring in All White Pearl is on its way for everyday training and workouts.",
@@ -71,7 +72,7 @@ window.CHRISTMAS_GIFTS = [
     id: "glen-ivy-gift-card",
     label: "Gift 3",
     tagText: "No. 03",
-    kicker: "Gift 3 of 3 · A Day to Unwind",
+    kicker: "Gift 3 of 4 · A Day to Unwind",
     title: "Glen Ivy Gift Card",
     message:
       "A gift card to Glen Ivy Hot Springs — Southern California’s iconic day spa in Temescal Valley. Whenever you’re ready for an unhurried day away, explore its mineral pools and gardens at your own pace.",
@@ -101,6 +102,44 @@ window.CHRISTMAS_GIFTS = [
         sourceLabel: "glenivy.com/the-water",
         caption: "Sunlit mineral pools & fountain",
         alt: "Guests relaxing in a sunlit mineral pool beside a sparkling fountain and palms at Glen Ivy Hot Springs",
+        fit: "cover"
+      }
+    ]
+  },
+  {
+    id: "ghostbed-climate-pro",
+    label: "Gift 4",
+    tagText: "No. 04",
+    kicker: "Gift 4 of 4 · Cooler, Cozier Nights",
+    title: "GhostBed Climate Pro™",
+    message:
+      "An active cooling and heating mattress cover designed to keep your sleep surface just the way you like it. It circulates temperature-controlled water over the mattress you already love — easy to dial in from the bedside Control Hub or the free app, with no subscription required.",
+    accent: "midnight",
+    statusBadge: "",
+    footerNote: "Official product photos from GhostBed",
+    images: [
+      {
+        src: "https://www.ghostbed.com/images/climate-pro/meet-silo.webp",
+        sourceUrl: "https://www.ghostbed.com/products/climate-pro",
+        sourceLabel: "ghostbed.com",
+        caption: "GhostBed Climate Pro™ — Cover, Control Hub & App",
+        alt: "The GhostBed Climate Pro™ Control Hub, folded mattress cover, and the GhostBed app on a phone",
+        fit: "cover"
+      },
+      {
+        src: "https://www.ghostbed.com/images/climate-pro/schedule-0900pm.webp",
+        sourceUrl: "https://www.ghostbed.com/products/climate-pro",
+        sourceLabel: "ghostbed.com",
+        caption: "Active cooling & heating on your bed",
+        alt: "Bedroom in evening lighting with a bed fitted with the GhostBed Climate Pro™ cover and the Control Hub on the nightstand",
+        fit: "cover"
+      },
+      {
+        src: "https://www.ghostbed.com/images/climate-pro/hub-nightstand.webp",
+        sourceUrl: "https://www.ghostbed.com/products/climate-pro",
+        sourceLabel: "ghostbed.com",
+        caption: "Bedside Control Hub",
+        alt: "The GhostBed Climate Pro™ Control Hub on a bedside nightstand beside a lamp with hoses routed to the bed",
         fit: "cover"
       }
     ]

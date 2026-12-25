@@ -6,7 +6,7 @@ A cozy, zero-dependency static Christmas gift-opening experience built with HTML
 
 - `index.html` — Semantic page structure, illustrated gift stage, progress indicator, and closing greeting.
 - `styles.css` — Evergreen/midnight/cream holiday theme, bespoke gift wrapping styles, choreographed unwrapping animations, responsive 320px+ layout, and `prefers-reduced-motion` support.
-- `gifts.js` — Plainly editable gift data in reveal order (1. KANE recovery sneakers, 2. Coming soon: replacement Groove Life workout ring — All White Pearl, 3. Glen Ivy gift card) with verified official brand imagery and source links.
+- `gifts.js` — Plainly editable gift data in reveal order (1. KANE recovery sneakers, 2. Coming soon: replacement Groove Life workout ring — All White Pearl, 3. Glen Ivy gift card, 4. GhostBed Climate Pro™ active cooling & heating mattress cover) with verified official brand imagery and source links.
 - `app.js` — Explicit state machine (`ready` → `opening` → `revealed` → `complete`), inline multi-photo gallery switcher, image fallbacks, polite screen-reader announcements, and restart flow.
 - `SPEC.md` — Product and technical specification.
 
