@@ -1,8 +1,8 @@
 # Christmas Gift 2026 — Product and Technical Specification
 
-**Status:** Gift sequence specified; official image URLs pending verification
-**Deployment target:** GitHub Pages, once visibility is explicitly configured
-**Current repository state:** Specification and placeholder only; the experience is not implemented.
+**Status:** Implemented; official brand image URLs and source pages verified
+**Deployment target:** GitHub Pages (`.github/workflows/pages.yml` publishes root static files on pushes to `main` and manual dispatch)
+**Current repository state:** Implemented with dependency-free static HTML, CSS, and vanilla JavaScript (`index.html`, `styles.css`, `gifts.js`, `app.js`).
 
 ## 1. Product summary
 
@@ -24,7 +24,6 @@ The experience should feel like unwrapping a gift, work on phones and desktop, a
 - Accounts, analytics, APIs, a database, or server-side features.
 - Automatic timed opening, random gift order, or simultaneous opening.
 - Audio that plays without an explicit user action.
-- A full implementation in this repository until the build phase begins.
 
 ## 3. Audience and experience flow
 
@@ -36,15 +35,15 @@ The experience should feel like unwrapping a gift, work on phones and desktop, a
 
 The initial sequence contains exactly the three specified gifts below. Keep gift content data-driven so its order, message, and image references are separate from the interaction logic.
 
-### Gift sequence and image needs
+### Gift sequence and verified official imagery
 
-| Order | Gift and reveal | Real imagery to use |
+| Order | Gift and reveal | Verified official imagery & source pages |
 | --- | --- | --- |
-| 1 | **Glen Ivy gift card.** Present it as a spa-day gift and show what to expect from the destination without inventing amenities or package details. | Use several official Glen Ivy photos that represent the location and spa experience. Direct image URLs and the source page still need verification. |
-| 2 | **KANE recovery sneakers.** Frame them as post-run footwear for long runs and women's marathon days; do not make unsupported medical or performance claims. | Use official KANE product photos for the recovery shoe. Direct image URLs and the product source page still need verification. |
-| 3 | **Coming soon: replacement Groove Life workout ring, All White Pearl.** Make the coming-soon status clear and preserve the user's exact color/name description. | Use an official Groove Life product photo of the All White Pearl ring. Direct image URL and the product source page still need verification. |
+| 1 | **KANE recovery sneakers.** Frame them as post-run footwear for long runs and women's marathon days; do not make unsupported medical or performance claims. | Official KANE Footwear product & lifestyle photos from `https://kanefootwear.com/products/white-black-speckle`, `https://kanefootwear.com/products/revive-marathon-fade-26`, and `https://kanefootwear.com/pages/recovery-shoes-for-women`. |
+| 2 | **Coming soon: replacement Groove Life workout ring, All White Pearl.** Make the coming-soon status clear and preserve the user's exact color/name description. | Official Groove Life product photo (`Custom_Thin_Solid_Pearl_View_01-01.webp`) from `https://www.groovelife.com/products/groove-solid-silicone-ring-pearl`. |
+| 3 | **Glen Ivy gift card.** Present it as a spa-day gift and show what to expect from the destination without inventing amenities or package details. | Three official Glen Ivy Hot Springs photos (resort aerial, Lounge Pool aerial, and sunlit mineral pools) from `https://glenivy.com/`, `https://glenivy.com/photos/`, and `https://glenivy.com/the-water/`. |
 
-Use the brand's own image assets, link each image to its source page, and provide descriptive alt text. Do not substitute generic stock photos or fabricate image URLs. Do not consider the experience ready to publish until each direct image URL and source page has been verified.
+Use the brand's own image assets, link each image to its source page, and provide descriptive alt text. Do not substitute generic stock photos or fabricate image URLs. Load external images with `referrerpolicy="no-referrer"` and retain gift copy and source links if an image fails to load.
 
 ## 4. Visual direction
 
