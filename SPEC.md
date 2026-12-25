@@ -6,7 +6,7 @@
 
 ## 1. Product summary
 
-Create a warm, playful Christmas page where a visitor opens three illustrated presents one at a time. Each present animates open and reveals its gift details and message. The visitor controls the pace by clicking or activating a button; presents never open automatically.
+Create a warm, playful Christmas page where a visitor opens four illustrated presents one at a time. Each present animates open and reveals its gift details and message. The visitor controls the pace by clicking or activating a button; presents never open automatically.
 
 The experience should feel like unwrapping a gift, work on phones and desktop, and remain usable with a keyboard, screen reader, or reduced-motion preference.
 
@@ -30,10 +30,10 @@ The experience should feel like unwrapping a gift, work on phones and desktop, a
 1. **Arrive:** Show a Christmas greeting, a brief invitation, and the first wrapped present. Make the opening action visible without requiring scrolling on a typical phone.
 2. **Open:** The visitor activates **Open gift 1**. Only the next unopened gift is actionable.
 3. **Reveal:** The gift opens, then its message and associated imagery appear in a readable card. The opened gift remains visible as part of the scene.
-4. **Continue:** After the animation completes, update the action to **Open gift 2**, then **Open gift 3**. Keep the order fixed.
-5. **Finish:** After the third gift, show a simple Christmas closing message and a **Start again** action. Restart resets the sequence to the first gift.
+4. **Continue:** After the animation completes, update the action to **Open gift 2**, **Open gift 3**, and **Open gift 4**. Keep the order fixed.
+5. **Finish:** After the fourth gift, show a simple Christmas closing message and a **Start again** action. Restart resets the sequence to the first gift.
 
-The initial sequence contains exactly the three specified gifts below. Keep gift content data-driven so its order, message, and image references are separate from the interaction logic.
+The sequence contains the four specified gifts below. Keep gift content data-driven so its order, message, and image references are separate from the interaction logic.
 
 ### Gift sequence and verified official imagery
 
@@ -42,6 +42,7 @@ The initial sequence contains exactly the three specified gifts below. Keep gift
 | 1 | **KANE recovery sneakers.** Frame them as post-run footwear for long runs and women's marathon days; do not make unsupported medical or performance claims. | Official KANE Footwear product & lifestyle photos from `https://kanefootwear.com/products/white-black-speckle`, `https://kanefootwear.com/products/revive-marathon-fade-26`, and `https://kanefootwear.com/pages/recovery-shoes-for-women`. |
 | 2 | **Coming soon: replacement Groove Life workout ring, All White Pearl.** Make the coming-soon status clear and preserve the user's exact color/name description. | Official Groove Life product photo (`Custom_Thin_Solid_Pearl_View_01-01.webp`) from `https://www.groovelife.com/products/groove-solid-silicone-ring-pearl`. |
 | 3 | **Glen Ivy gift card.** Present it as a spa-day gift and show what to expect from the destination without inventing amenities or package details. | Three official Glen Ivy Hot Springs photos (resort aerial, Lounge Pool aerial, and sunlit mineral pools) from `https://glenivy.com/`, `https://glenivy.com/photos/`, and `https://glenivy.com/the-water/`. |
+| 4 | **GhostBed Climate Pro™.** Active cooling and heating mattress cover with bedside Control Hub and free app; keep copy accurate to official product features without unsupported health claims. | Three official GhostBed Climate Pro™ photos (studio hub/cover/app hero, evening bedroom lifestyle, and bedside Control Hub) from `https://www.ghostbed.com/products/climate-pro`. |
 
 Use the brand's own image assets, link each image to its source page, and provide descriptive alt text. Do not substitute generic stock photos or fabricate image URLs. Load external images with `referrerpolicy="no-referrer"` and retain gift copy and source links if an image fails to load.
 
@@ -50,7 +51,7 @@ Use the brand's own image assets, link each image to its source page, and provid
 - **Mood:** Cozy, celebratory, handmade, and clear—not a dense dashboard.
 - **Palette:** Evergreen and midnight winter tones for the setting; warm cream for message cards; restrained cranberry and gold for gift accents. Maintain readable contrast for all text and controls.
 - **Composition:** A centered greeting above a prominent gift area; keep the active present visually dominant. Show opened gifts, their real gift imagery, and revealed messages in a tidy sequence that reflows on narrow screens.
-- **Illustration:** Construct boxes, lids, ribbons, bows, and small seasonal accents from CSS and/or inline SVG. Use official externally hosted images for the three real gifts; do not require external fonts or services.
+- **Illustration:** Construct boxes, lids, ribbons, bows, and small seasonal accents from CSS and/or inline SVG. Use official externally hosted images for the four real gifts; do not require external fonts or services.
 - **Decoration:** Optional snow or sparkle effects must be subtle, nonessential to understanding, and disabled or reduced for visitors who prefer reduced motion.
 
 ## 5. Interaction and animation requirements
@@ -61,7 +62,7 @@ Use the brand's own image assets, link each image to its source page, and provid
 - Keep the sequence deterministic and in the configured data order.
 - During an opening animation, disable repeat activation and ignore duplicate input so a gift cannot be skipped or opened twice.
 - Do not make locked or future presents appear actionable.
-- After the reveal, make the next action clear. After gift 3, replace it with the completion and restart actions.
+- After the reveal, make the next action clear. After gift 4, replace it with the completion and restart actions.
 - Restart returns the page to the initial state without reloading.
 - State is in memory only. Refreshing the page starts the sequence over; do not store gift progress or personal data.
 
@@ -83,7 +84,7 @@ Respect `prefers-reduced-motion: reduce`. Replace movement and decorative effect
 
 ## 6. Content model
 
-Keep the three gifts in one plainly editable JavaScript data structure (or equivalent static data source). Each item contains:
+Keep the four gifts in one plainly editable JavaScript data structure (or equivalent static data source). Each item contains:
 
 | Field | Requirement |
 | --- | --- |
@@ -93,7 +94,7 @@ Keep the three gifts in one plainly editable JavaScript data structure (or equiv
 | `accent` | Optional theme token from a small approved palette |
 | `images` | One or more official image URLs, each with descriptive alt text and a source-page URL |
 
-Use the three gift descriptions in the sequence above; do not invent personal details, venue amenities, product specifications, or health benefits. Treat message text as plain text, not HTML. If no gifts are configured, show a helpful empty state rather than a broken control.
+Use the four gift descriptions in the sequence above; do not invent personal details, venue amenities, product specifications, or health benefits. Treat message text as plain text, not HTML. If no gifts are configured, show a helpful empty state rather than a broken control.
 
 ## 7. Accessibility and responsive behavior
 
@@ -118,11 +119,11 @@ Use the three gift descriptions in the sequence above; do not invent personal de
 
 ## 9. Acceptance criteria
 
-The first implementation is ready when all of the following are true:
+The implementation is ready when all of the following are true:
 
 1. A first-time visitor sees a Christmas greeting, one clear opening button, and a wrapped present.
 2. Activating the button opens exactly one present and reveals its matching message; repeated activation during animation cannot skip a present.
-3. The initial experience contains exactly the three specified gifts and opens them in order, one at a time.
+3. The experience contains the four specified gifts and opens them in order, one at a time.
 4. Opened gifts and messages remain visible until restart or page refresh; restart restores the initial state.
 5. An empty gift list produces a useful empty state, not an exception or dead button.
 6. All controls work by keyboard and touch, expose meaningful accessible names, and provide a polite announcement when a message is revealed.
@@ -137,7 +138,7 @@ The current repository is a private personal repository. GitHub Pages private vi
 
 ## 10. Suggested implementation checks
 
-- Manually test the three-gift sequence, restart, and empty list.
+- Manually test the four-gift sequence, restart, and empty list.
 - Verify keyboard-only operation and the reduced-motion setting.
 - Check a narrow mobile viewport and desktop layout for overflow, readable message cards, and image fallback behavior.
 - Confirm the Pages workflow succeeds from the repository's default branch and the published page loads at its repository URL.
