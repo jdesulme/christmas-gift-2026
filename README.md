@@ -6,7 +6,7 @@ A build-ready specification for a small, festive Christmas gift-opening experien
 
 ## GitHub Pages
 
-The included workflow publishes the repository root whenever changes are pushed to `main`. To enable it after creating the GitHub repository, open **Settings → Pages** and select **GitHub Actions** as the build and deployment source. The workflow can then be run from the Actions tab or triggered by a push.
+The included workflow publishes the repository root whenever changes are pushed to `main`. It attempts to enable GitHub Pages automatically; if repository or account policy prevents that, open **Settings → Pages**, select **GitHub Actions** as the build and deployment source, and rerun the workflow.
 
 ## Later implementation direction
 
